@@ -11,6 +11,7 @@ Features:
 - Light/dark theme toggle with the selected theme saved in browser storage
 - Accessible navigation, including a skip-to-content link
 - A media carousel to display videos and posters for past presented work
+- Added select video and images from Gallery of Fluid Motion
 
 In progress:
 - Adding video and images for published research
