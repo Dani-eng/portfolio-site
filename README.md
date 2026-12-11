@@ -1,7 +1,7 @@
 # portfolio-site
 A responsive personal portfolio presenting my background in computational fluid dynamics (CFD), fluid–structure interaction (FSI), multiphysics simulation, and aerospace-related research.
 
-Features:
+## Features:
 - Professional introduction and technical skills
 - Selected research projects and peer-reviewed publications
 - Education, research, and industry experience
@@ -13,7 +13,7 @@ Features:
 - A media carousel to display videos and posters for past presented work
 - Added select video and images from Gallery of Fluid Motion
 
-In progress:
+## In progress:
 - Adding video and images for published research
 - Adding github links to selected projects in Github
 
